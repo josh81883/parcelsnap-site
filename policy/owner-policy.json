@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "updated": "2026-12-14",
+  "comment": "Owner-name suppression. Rules can only HIDE owner names, never show more. The apps bundle this file and also read the copy published at https://raw.githubusercontent.com/josh81883/parcelsnap-site/main/policy/owner-policy.json (once a day); the two are combined, so the published copy can add suppressions but cannot remove bundled ones.",
+  "disableEverywhere": false,
+  "states": [],
+  "counties": [],
+  "providers": ["us-mt-statewide"],
+  "parcels": [],
+  "protectedNamePatterns": ["CONFIDENTIAL", "REDACTED", "WITHHELD", "PROTECTED", "SUPPRESSED", "NOT DISCLOSED", "UNDISCLOSED", "EXEMPT RECORD", "SEALED"]
+}
